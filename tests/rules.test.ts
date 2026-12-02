@@ -1,4 +1,4 @@
-import test from 'node:test';
+import { test } from 'vitest';
 import assert from 'node:assert/strict';
 import { emptyShip, recomputeShip, saveShip, getShip, importShips, listShips } from '../src/lib/storage';
 import { budgetForLevel, withGrantedSystems, computeCreditsSpent, computeShieldPoints, dmEngineUpgradeCost, canInstallUpgrade, validateShip, canInstallSystem, canInstallFighterSystem, canEquipWeaponOnFighterClass, slotsUsed, fighterSlotCapacity, fighterSlotsUsed, fighterBayMhp, fighterBayShieldPoints, fighterBayLoadoutBillableCost, setFighterBayCatalogId, gunnerAttackBonus, setFighterBuildHull, addWeapon, installSystem, addFighterWeapon } from '../src/lib/rules';
